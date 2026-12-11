@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <filter id="icon-shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000000" flood-opacity="0.16"/>
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <!-- Pure white macOS rounded squircle background -->
+  <rect x="100" y="100" width="824" height="824" rx="185.4" ry="185.4" fill="#FFFFFF" filter="url(#icon-shadow)"/>
+
+  <!-- 80% circular progress ring with top-left gap (#3A6DED / RGB 58,109,237) -->
+  <path d="M 467.89 233.47 A 282.0 282.0 0 1 1 233.47 467.89"
+        fill="none" stroke="#3A6DED" stroke-width="60.0" stroke-linecap="round"/>
+
+  <!-- Centered flat minimalist MacBook Pro silhouette -->
+  <g>
+    <path d="M 402.00,409.50 H 622.00 A 20,20 0 0 1 642.00,429.50 V 569.50 A 6,6 0 0 1 636.00,575.50 H 388.00 A 6,6 0 0 1 382.00,569.50 V 429.50 A 20,20 0 0 1 402.00,409.50 Z" fill="#3A6DED"/>
+    <rect x="485.00" y="422.50" width="54" height="12" rx="6" ry="6" fill="#FFFFFF"/>
+    <path d="M 355.00,588.50 H 669.00 A 5,5 0 0 1 674.00,593.50 V 601.50 A 13,13 0 0 1 661.00,614.50 H 363.00 A 13,13 0 0 1 350.00,601.50 V 593.50 A 5,5 0 0 1 355.00,588.50 Z" fill="#3A6DED"/>
+    <path d="M 485.00,588.00 H 539.00 A 0,0 0 0 1 539.00,588.00 V 592.00 A 4,4 0 0 1 535.00,596.00 H 489.00 A 4,4 0 0 1 485.00,592.00 V 588.00 A 0,0 0 0 1 485.00,588.00 Z" fill="#FFFFFF"/>
+  </g>
+</svg>
